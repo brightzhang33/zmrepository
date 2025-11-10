@@ -1,0 +1,54 @@
+Reference,Part Number,Description,Qty,Unit Price (USD),Supplier,Alternatives,Notes
+U1,MCP1703 or LP5912,3.3V LDO Regulator (>300mA),1,0.5,Digi-Key / Mouser,LDO133 / LM1117,Low-noise recommended; choose based on thermal requirements
+U2,STM32U575xx,MCU - STM32U5 Series,1,10.0,Digi-Key / Mouser,"STM32H735, STM32L5",Ultra-low power; select specific package (BGA/LQFP)
+U3,NXP SE050,Secure Element (ECC/AES/RSA),1,8.5,NXP / Digi-Key,ATECC608B (Microchip),I2C interface; 24-pin LQFP recommended
+U4,SH1106 or SSD1309,1.3" OLED Display Driver,1,2.0,Digi-Key / Alibaba,"SSD1306, IL9325","3 or 4-wire SPI; 128x64 or 128x96 resolution"
+U5,MCP73831 (Optional),Li-Ion Battery Charger,1,0.8,Digi-Key / Mouser,BQ24074 / LTC4054,For battery-powered variant; optional
+U6,DW01 (Optional),Battery Protection IC,1,0.3,Digi-Key / Alibaba,BQ29700,Over-voltage/current protection; optional with U5
+J1,USB-C Receptacle (16-pin),USB-C Connector,1,0.3,Digi-Key / Alibaba,UPD-0024-08-160A,UFP mode (device); SMD or thru-hole
+J2,10-pin Cortex-M SWD,Debug Connector,1,0.8,Digi-Key / Mouser,Tag-Connect TC2050,Can use pogo pads instead; optional for production
+J3,JST-PH 2x1 (Optional),Battery Connector,1,0.2,Digi-Key / Alibaba,Micro USB JST,For battery variant only; optional
+C1,100nF 0603,Ceramic Capacitor (X7R/X5R),10,0.01,Digi-Key,"TDK C0G, Murata GRM",General purpose decoupling; many required
+C2,10µF 0603,Ceramic Capacitor (X5R),5,0.05,Digi-Key,Murata 18µF,Bulk capacitors at power supplies
+C3,20pF 0603,Crystal Load Capacitor (X7R),2,0.02,Digi-Key,Murata 22pF,For LSE crystal oscillator
+C4,1µF 0603,Ceramic Capacitor (X5R),3,0.02,Digi-Key,Murata,General purpose filtering
+R1,10kΩ 0603,Pull-up/Pull-down Resistor,10,0.01,Digi-Key,5% tolerance,BOOT pins; Button pull-ups; I2C pull-ups
+R2,4.7kΩ 0603,I2C Pull-up Resistor,2,0.01,Digi-Key,5% tolerance,SCL/SDA lines for SE050
+R3,100Ω 0603,Series Resistor (SWD),2,0.01,Digi-Key,Optional ESD protection on debug lines
+R4,10kΩ 0603,Tamper Pull-up Resistor,1,0.01,Digi-Key,Shell switch pull-up
+X1,32.768kHz Crystal,LSE Oscillator,1,0.5,Digi-Key / Mouser,"Abracon ABS07, TXC",Low-speed crystal for RTC
+X2,8MHz or 16MHz Crystal (Optional),HSE Oscillator,1,0.5,Digi-Key / Mouser,Leave unpopulated initially,High-speed crystal; optional for PCIe/USB
+SW1,Momentary Tactile Button,User Button (Select),1,0.1,Digi-Key / Alibaba,6mm x 6mm SMD or thru-hole,Debounce capacitor required
+SW2,Momentary Tactile Button,User Button (Back),1,0.1,Digi-Key / Alibaba,6mm x 6mm SMD or thru-hole,Debounce capacitor required
+SW3,Normally Open Switch,Shell/Case Tamper,1,1.0,Mechanical supplier,Custom or standard micro-switch,Fail-safe design; opens when case removed
+D1,USBLC6-2SC6,ESD Diode Array (USB),1,0.4,Digi-Key / Mouser,"SP3012 series, NUP series",Common pin to GND; protects D+/D-/VBUS
+D2,BZX55C5V1 or SMAJ5.0A,TVS Diode (VBUS),1,0.15,Digi-Key / Mouser,P6KE5.1CA,Clamp at ~5.5V; optional if using full ESD array
+L1,600Ω @ 100MHz,Common-Mode Choke (USB),1,0.3,Digi-Key / Mouser,BLM32PG600SN1 (Murata),Reduces EMI on USB data lines
+L2,Optional Ferrite Bead,Ferrite on VBUS,1,0.1,Digi-Key / Mouser,BLM18PG470SN1,Power line filtering; optional
+FB1,Optional Ferrite Bead,VDDA Supply Isolation,1,0.1,Digi-Key / Mouser,BLM18PG,Analog supply filtering; optional
+BZ1,Optional Piezo Buzzer,Audio Feedback,1,0.5,Digi-Key / Alibaba,5V or 3.3V rated,"Active buzzer (self-oscillating) preferred; optional"
+TP1-TP6,Test Pad / Via,Test Points,6,0.05,PCB manufacturer,1.27x1.27mm via-in-pad,SWDIO / SWDCLK / NRST / VDD / GND / SWO
+
+Notes and Part Selection Guidance:
+"1. MCU (U2): STM32U575 or STM32U585 recommended; select BGA (208-pin) or LQFP (176-pin) based on volume"
+"2. Secure Element (U3): NXP SE050 for modern wallet designs; ATECC608B as cost alternative"
+"3. OLED Display (U4): 1.3"" SPI models (SH1106/SSD1309); verify SPI vs. I2C interface"
+"4. USB Connector (J1): Check for SMD vs. THT availability; UFP (Device Mode) required"
+"5. Batteries (Optional U5/U6): For wireless variant; omit for USB-only design"
+"6. Debug Connector (J2): Use 10-pin for samples; consider pogo (Tag-Connect) for production"
+"7. Crystal (X1): Always populate LSE; HSE optional for future wireless upgrades"
+"8. ESD Protection: USBLC6 covers USB lines; TVS on VBUS is optional secondary protection"
+"9. Resistor/Capacitor tolerances: 5% resistors and X7R/X5R dielectric acceptable"
+"10. All passive components: 0603 package recommended for hand assembly; 0402 for space-constrained designs"
+
+Supply Chain Notes:
+"- Digi-Key and Mouser: Primary suppliers for most components"
+"- Alibaba/LC: Cost-effective for bulk orders; longer lead times"
+"- NXP Direct: For SE050 quantities (volume discounts)"
+"- Local supplier: Check availability before finalizing BOM"
+
+Future Revisions:
+"- Add wireless module footprint if needed (BLE/WiFi)"
+"- External Flash (QSPI) for firmware/resources (if storage needed)"
+"- Current measurement points for power profiling"
+"- RF shielding guards if high-speed clocks required"

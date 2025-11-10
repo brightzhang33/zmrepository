@@ -1,0 +1,58 @@
+(kicad_symbol_lib
+  (version 20230121)
+  (generator kicad_symbol_editor)
+
+  (symbol "SE050" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (id 0) (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15))))
+    (property "Value" "SE050" (id 1) (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15))))
+    (property "Footprint" "" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15)) hide))
+    (property "Datasheet" "https://www.nxp.com/products/security-and-connectivity/secure-authentication-and-encryption/secure-element/se050" (id 3) (at 0 0 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15)) hide))
+    (symbol "SE050_0_1"
+      (rectangle (start -5.08 4.572) (end 5.08 -4.572)
+        (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "SE050_1_1"
+      (pin input line (at -7.62 2.54 0) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "1" (effects (font (size 1.27 1.27) (thickness 0.15)))))
+      (pin power_in line (at 0 -7.112 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "12" (effects (font (size 1.27 1.27) (thickness 0.15)))))
+      (pin power_in line (at 0 7.112 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "24" (effects (font (size 1.27 1.27) (thickness 0.15)))))
+      (pin bidirectional line (at -7.62 0 0) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "2" (effects (font (size 1.27 1.27) (thickness 0.15))))))))
+
+  (symbol "STM32U575" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (id 0) (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15))))
+    (property "Value" "STM32U575" (id 1) (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15))))
+    (property "Footprint" "LQFP176" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15)) hide))
+    (property "Datasheet" "https://www.st.com/en/microcontrollers-microprocessors/stm32u5-series.html" (id 3) (at 0 0 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15)) hide))
+    (symbol "STM32U575_0_1"
+      (rectangle (start -7.62 5.08) (end 7.62 -5.08)
+        (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "STM32U575_1_1"
+      (pin power_in line (at 0 7.62 270) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "1" (effects (font (size 1.27 1.27) (thickness 0.15)))))
+      (pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "2" (effects (font (size 1.27 1.27) (thickness 0.15))))))))
+
+  (symbol "MCP1703" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (id 0) (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15))))
+    (property "Value" "MCP1703" (id 1) (at 0 -3.81 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15))))
+    (property "Footprint" "SOT23-5" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15)) hide))
+    (property "Datasheet" "http://www.microchip.com/downloads/en/DeviceDoc/20005656B.pdf" (id 3) (at 0 0 0)
+      (effects (font (size 1.27 1.27) (thickness 0.15)) hide))
+    (symbol "MCP1703_0_1"
+      (rectangle (start -3.81 2.54) (end 3.81 -2.54)
+        (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "MCP1703_1_1"
+      (pin power_in line (at -6.35 1.27 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "1" (effects (font (size 1.27 1.27) (thickness 0.15)))))
+      (pin power_in line (at 0 -5.08 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "2" (effects (font (size 1.27 1.27) (thickness 0.15)))))
+      (pin power_out line (at 6.35 1.27 180) (length 2.54) (name "VOUT" (effects (font (size 1.27 1.27) (thickness 0.15)))) (number "3" (effects (font (size 1.27 1.27) (thickness 0.15))))))))
+
+  (comment "Placeholder symbol library for Hardware Wallet Project")
+  (comment "Add complete symbols as design progresses")
+)

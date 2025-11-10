@@ -1,0 +1,80 @@
+# KiCad project files
+*.kicad_pcb~
+*.kicad_sch~
+*.kicad_pro~
+*.sch~
+
+# KiCad generated files
+*.net
+*.pro.bak
+*.kicad_pos
+*.kicad_sed
+*.kicad_fpt
+*.kicad_drl
+*.gbr
+*.gbrx
+*.gko
+*.gds
+*.txt
+fp-info-cache
+sym-lib-table
+fp-lib-table
+
+# KiCad libraries
+*.lib~
+*.dcm~
+*.pretty~
+
+# Generated Gerber and plotting files
+gerber/
+plot/
+*.pdf
+*.ps
+
+# Manufacturing files
+nc_files/
+*.dxf
+*.dwg
+*.dwf
+
+# Simulation files
+*.cir
+*.raw
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Project-specific temp files
+temp/
+tmp/
+*.bak
+*.backup
+
+# Documentation generated files
+docs/_build/
+
+# Virtual environments
+venv/
+env/
+.env

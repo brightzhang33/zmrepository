@@ -1,0 +1,103 @@
+{
+  "board": {
+    "active_layer": 0,
+    "active_layer_preset": ""
+  },
+  "eda_version": "8.0.0",
+  "meta": {
+    "filename": "hardware-wallet.kicad_pro",
+    "version": 1
+  },
+  "net": {
+    "net_code": 0
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "specctra_dsn": "",
+      "step": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_bus_thickness": 12.0,
+      "default_font_size": 60.0,
+      "default_font_thickness": 12.0,
+      "default_line_thickness": 6.0,
+      "default_text_offset_ratio": 0.15,
+      "default_wire_thickness": 6.0,
+      "field_names": [],
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "junction_size_choice": 3,
+      "pin_symbol_size": 0.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_sch_dir": "",
+    "legacy_sch_file": "",
+    "net_formats": ".net",
+    "ngspice": {
+      "fix_include_paths": true,
+      "fix_passive_vals": false,
+      "meta": {
+        "date": "20240101",
+        "filename": "ngspice-model",
+        "version": 1
+      },
+      "model_mode": 0,
+      "workbook_filename": ""
+    },
+    "page_layout_descr_file": "",
+    "plot_directory": ".",
+    "spice_adjust_passive_values": false,
+    "spice_external_command": "ngspice '%s'",
+    "subpart_first_id": 65,
+    "use_alt_color_theme": false,
+    "use_net_attributes": false
+  },
+  "sheets": [
+    [
+      "d1b8b127-3a3b-4c1e-8a4b-1a2b3c4d5e6f",
+      "root"
+    ],
+    [
+      "a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6",
+      "Power Supply"
+    ],
+    [
+      "b2c3d4e5-f6a7-48b9-c0d1-e2f3a4b5c6d7",
+      "USB-C & ESD Protection"
+    ],
+    [
+      "c3d4e5f6-a7b8-49ca-d1e2-f3a4b5c6d7e8",
+      "MCU & Core"
+    ],
+    [
+      "d4e5f6a7-b8c9-4adb-e2f3-a4b5c6d7e8f9",
+      "Secure Element"
+    ],
+    [
+      "e5f6a7b8-c9da-4bec-f3a4-b5c6d7e8f9a0",
+      "Display & Input"
+    ],
+    [
+      "f6a7b8c9-daeb-4cfd-a4b5-c6d7e8f9a0b1",
+      "SWD & Debug"
+    ],
+    [
+      "a7b8c9da-ebfc-4d0e-b5c6-d7e8f9a0b1c2",
+      "Tamper Detection"
+    ]
+  ],
+  "symbol_libraries": []
+}

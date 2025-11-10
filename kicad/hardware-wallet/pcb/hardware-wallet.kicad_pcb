@@ -1,0 +1,161 @@
+(kicad_pcb (version 20221018) (host pcbnew 8.0.0))
+
+  (general
+    (thickness 1.6)
+    (legacy_teardrops no)
+  )
+
+  (paper "A4")
+
+  (title_block
+    (title "Hardware Wallet - PCB Layout")
+    (date "2024-01-15")
+    (rev "1.0")
+    (comment 1 "Manufacturing-Oriented Design")
+    (comment 2 "Ultra-Low Power Hardware Wallet")
+    (comment 3 "4-Layer PCB: Signal/Ground/VDD/Signal")
+  )
+
+  (layers
+    (0 "F.Cu" signal)
+    (1 "In1.Cu" power)
+    (2 "In2.Cu" power)
+    (31 "B.Cu" signal)
+    (32 "B.Adhes" user)
+    (33 "F.Adhes" user)
+    (34 "B.Paste" user)
+    (35 "F.Paste" user)
+    (36 "B.SilkS" user)
+    (37 "F.SilkS" user)
+    (38 "B.Mask" user)
+    (39 "F.Mask" user)
+    (40 "Dwgs.User" user)
+    (41 "Cmts.User" user)
+    (42 "Eco1.User" user)
+    (43 "Eco2.User" user)
+    (44 "Edge.Cuts" user)
+    (45 "Margin" user)
+    (46 "B.CrtYd" user)
+    (47 "F.CrtYd" user)
+    (48 "B.Fab" user)
+    (49 "F.Fab" user)
+  )
+
+  (setup
+    (stackup
+      (layer "F.SilkS" (type "Top Silk Screen"))
+      (layer "F.Paste" (type "Top Solder Paste"))
+      (layer "F.Mask" (type "Top Solder Mask") (color "Green") (thickness 0.0001))
+      (layer "F.Cu" (type "copper") (thickness 0.0035))
+      (layer "dielectric 1" (type "core") (thickness 0.2285) (material "FR4"))
+      (layer "In1.Cu" (type "copper") (thickness 0.0035))
+      (layer "dielectric 2" (type "prepreg") (thickness 0.0945) (material "FR4"))
+      (layer "In2.Cu" (type "copper") (thickness 0.0035))
+      (layer "dielectric 3" (type "core") (thickness 0.2285) (material "FR4"))
+      (layer "B.Cu" (type "copper") (thickness 0.0035))
+      (layer "B.Mask" (type "Bottom Solder Mask") (color "Green") (thickness 0.0001))
+      (layer "B.Paste" (type "Bottom Solder Paste"))
+      (layer "B.SilkS" (type "Bottom Silk Screen"))
+    )
+    (pad_to_mask_clearance 0.0)
+    (pcbplotparams
+      (layerselection 0x00010fc_ffffffff)
+      (usegerberextensions false)
+      (usegerberattributes false)
+      (usegerberadvancedattributes false)
+      (creategerberjobfile false)
+      (svguseinch false)
+      (svgprecision 6)
+      (otherdxfvariant false)
+      (dxfpolygonmode true)
+      (dxfimperialunits true)
+      (dxfusepcbnewfont true)
+      (psnegative false)
+      (psa4output false)
+      (plotreference true)
+      (plotvalue true)
+      (plotinvisibletext false)
+      (padsize 1.524 0.762)
+      (padrotation 0)
+      (plotskiptext false)
+      (plotskippcbnewtext false)
+      (padsmarktype 1)
+      (subfactor 1)
+      (outputformat 1)
+      (mirror false)
+      (useauxOrigin false)
+      (hpglpennumber 1)
+      (hpglpenspeed 20)
+      (hpglpendiameter 15.625)
+      (hpkm false)
+      (hpgloffset 0 0)
+      (hpshrinkfactor 100)
+      (rhino false)
+      (measurementunits 1)
+      (scaleselection 1)
+      (recordModeStrs 12)
+      (won_page_size 0)
+      (x_finegrid_adj 0)
+      (y_finegrid_adj 0)
+      (pollygon_mode 0)
+      (maximum_error 0.005)
+      (media_type 1)
+      (orientationMode 270)
+      (log2SPRM 0)
+    )
+  )
+
+  (net 0 "")
+  (net 1 "GND")
+  (net 2 "VDD_3V3")
+  (net 3 "VUSB_5V")
+  (net 4 "USB_DP")
+  (net 5 "USB_DM")
+  (net 6 "SCL_SE")
+  (net 7 "SDA_SE")
+  (net 8 "SPI_CLK")
+  (net 9 "SPI_MOSI")
+  (net 10 "SPI_DC")
+  (net 11 "BTN_SEL")
+  (net 12 "BTN_BACK")
+  (net 13 "TAMPER_IN")
+  (net 14 "SWDIO")
+  (net 15 "SWDCLK")
+  (net 16 "NRST")
+
+  (comment
+    "PCB Layout TODO:"
+    "1. Import netlist from schematic"
+    "2. Place major components (MCU, SE050, LDO, USB connector)"
+    "3. Route critical signals (USB differential, I2C, SPI)"
+    "4. Fill ground and power planes"
+    "5. Add thermal vias for MCU package"
+    "6. Design rule check (DRC)"
+    "7. Generate manufacturing files (Gerber, drill, BOM)"
+  )
+
+  (comment
+    "Design Rule Recommendations:"
+    "- Minimum trace width: 0.15mm (6mil)"
+    "- Minimum trace clearance: 0.15mm (6mil)"
+    "- Via diameter: 0.3mm (12mil hole, 0.6mm pad)"
+    "- USB differential impedance: 90Ω (for twisted pair)"
+    "- Thermal vias under MCU: 8x8 array, 0.3mm diameter"
+  )
+
+  (comment
+    "Layer Stack Reference:"
+    "Layer 1 (F.Cu):   Signal + Component side"
+    "Layer 2 (In1.Cu): Ground Plane"
+    "Layer 3 (In2.Cu): VDD_3V3 Power Plane"
+    "Layer 4 (B.Cu):   Signal + Via side"
+  )
+
+  (gr_line (start 10 10) (end 100 10) (layer "Edge.Cuts") (width 0.1) (tstamp "placeholder"))
+  (gr_line (start 100 10) (end 100 100) (layer "Edge.Cuts") (width 0.1) (tstamp "placeholder"))
+  (gr_line (start 100 100) (end 10 100) (layer "Edge.Cuts") (width 0.1) (tstamp "placeholder"))
+  (gr_line (start 10 100) (end 10 10) (layer "Edge.Cuts") (width 0.1) (tstamp "placeholder"))
+
+  (gr_text "PCB Layout - Hardware Wallet Device\nTo be populated by board designer\nBased on completed schematics" (at 50 55) (layer "Cmts.User") (tstamp "placeholder"))
+
+)
